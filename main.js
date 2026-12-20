@@ -43,7 +43,7 @@
       <div class="row"><button class="b p" data-open="cv">${u.viewCv}</button><button class="b" data-open="contact">${u.contactMe}</button></div>`);
     // 2 About
     const a = T.about;
-    slides.push(`<div class="about"><img class="photo" src="assets/photo.jpg" alt="${a.photoAlt}" width="250" height="250"><div><div class="k">${a.kicker}</div><h2>${a.title}</h2><p class="txt">${a.text}</p>${facts(a.facts)}</div></div>`);
+    slides.push(`<div class="about"><img class="photo" src="assets/photo.jpg" alt="${a.photoAlt}" width="250" height="250"><div>${a.kicker ? `<div class="k">${a.kicker}</div>` : ""}<h2>${a.title}</h2><p class="txt">${a.text}</p>${facts(a.facts)}</div></div>`);
     // 3 Education
     const e = T.education;
     slides.push(`<div class="k">${e.kicker}</div><div class="edu">${e.degrees.map((d) => `
@@ -74,7 +74,7 @@
       <div class="card rc" role="button" tabindex="0" data-open="letter" data-i="${i}" lang="${lang === "de" ? "de" : "en"}"><div class="gl">${it.label}</div><div class="qm">“</div>
       <p class="qt" lang="en">${it.quote}</p><div class="qn"><b>${it.name}</b><span>${it.role}</span></div><span class="xa" aria-hidden="true">→</span></div>`).join("")}</div>`);
     // 8 Contact
-    slides.push(`<div class="k">${T.contact.kicker}</div><h1>${T.contact.title}</h1>
+    slides.push(`${T.contact.kicker ? `<div class="k">${T.contact.kicker}</div>` : ""}<h1>${T.contact.title}</h1>
       <p class="mail"><a href="mailto:${L.email}">${L.email}</a><button class="sm" data-copy="${L.email}">${u.copy}</button></p>
       <div class="row"><a class="b" href="${L.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="${L.github}" target="_blank" rel="noopener">GitHub</a>
       <button class="b p" data-open="cv">${u.viewCv}</button><button class="b" data-open="book">${u.book}</button></div>

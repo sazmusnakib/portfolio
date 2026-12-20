@@ -61,14 +61,14 @@ window.SITE = {
       sub: "M.Sc. Artificial Intelligence student at FAU · Nürnberg, Germany"
     },
     about: {
-      kicker: "01 — About",
+      kicker: "",
       title: "From teaching computer science<br>to securing AI.",
       text: "I'm an M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg. Before Germany, I was a lecturer in Dhaka, teaching six courses including cyber security. My research began with digital identity and formally verified protocols. Now I bring that security mindset to LLMs and AI agents.",
       facts: [["BASED IN", "Nürnberg, Germany"], ["LANGUAGES", "Bengali · English · German (A1)"], ["OPEN TO", "Werkstudent roles · Research & PhD positions"]],
       photoAlt: "Photo of Nazmus Sakib"
     },
     education: {
-      kicker: "02 — Education",
+      kicker: "Education",
       degrees: [
         { years: "2025 – now", title: "M.Sc. Artificial Intelligence", uni: "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)", uniLink: "fau", place: ", Germany",
           facts: [["FOCUS", "Deep Learning · Ethics of AI"], ["MINOR", "Business Economics"], ["EXPECTED", "March 2028"]] },
@@ -79,7 +79,7 @@ window.SITE = {
       note: "Transcripts and certificates available on request."
     },
     experience: {
-      kicker: "03 — Experience",
+      kicker: "Experience",
       roles: [
         { label: "WORK", years: "2023 – 2024", title: "Lecturer in CSE", org: "Asian University of Bangladesh, Dhaka",
           lines: [["TEACHING", "6 courses incl. Cyber Security"], ["SUPERVISION", "4 final-year student projects"], ["COMMITTEES", "Research, Branding, Activities"]],
@@ -102,7 +102,7 @@ window.SITE = {
       ]
     },
     research: {
-      kicker: "04 — Research",
+      kicker: "Research",
       venue: "ACM Distributed Ledger Technologies: Research and Practice · 2026 · First author",
       title: "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
       authors: "<b>N. Sakib</b>, M. Y. Ali, N. M. Momo, M. I. Mumu, M. A. Nahid, F. R. Chowdhury, M. S. Ferdous",
@@ -110,7 +110,7 @@ window.SITE = {
       looking: "Looking for PhD positions in LLM and AI agent security."
     },
     projects: {
-      kicker: "05 — Projects",
+      kicker: "Projects",
       items: [
         { label: "AI AGENT", years: "2026", title: "Inbox Triage Agent",
           lines: [["WHAT", "Triages support emails: category, urgency, draft reply"], ["TECH", "Python · Claude API · structured JSON"], ["STATUS", "Open source on GitHub"]],
@@ -145,7 +145,7 @@ window.SITE = {
       ]
     },
     recommendations: {
-      kicker: "06 — What others say",
+      kicker: "What others say",
       title: "",
       items: [
         { label: "THESIS SUPERVISOR", quote: "He has the academic attitude and the intellectual acumen to be successful in any graduate program.",
@@ -176,7 +176,7 @@ window.SITE = {
             ] } }
       ]
     },
-    contact: { kicker: "07 — Contact", title: "Let's talk." }
+    contact: { kicker: "", title: "Let's talk." }
   },
 
   /* ------------------------------------------------------------------ */
@@ -205,14 +205,14 @@ window.SITE = {
       sub: "M.Sc.-Student Künstliche Intelligenz an der FAU · Nürnberg"
     },
     about: {
-      kicker: "01 — Über mich",
+      kicker: "",
       title: "Vom Informatik-Unterricht<br>zur Sicherheit von KI.",
       text: "Ich studiere Künstliche Intelligenz (M.Sc.) an der FAU Erlangen-Nürnberg. Vor Deutschland war ich Dozent in Dhaka und habe sechs Kurse unterrichtet, darunter Cyber Security. Meine Forschung begann mit digitaler Identität und formal verifizierten Protokollen. Heute übertrage ich diesen Sicherheitsblick auf LLMs und KI-Agenten.",
       facts: [["WOHNORT", "Nürnberg"], ["SPRACHEN", "Bengalisch · Englisch · Deutsch (A1)"], ["OFFEN FÜR", "Werkstudentenstellen · Forschung & Promotion"]],
       photoAlt: "Foto von Nazmus Sakib"
     },
     education: {
-      kicker: "02 — Ausbildung",
+      kicker: "Ausbildung",
       degrees: [
         { years: "2025 – heute", title: "M.Sc. Künstliche Intelligenz", uni: "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)", uniLink: "fau", place: "",
           facts: [["SCHWERPUNKT", "Deep Learning · Ethics of AI"], ["NEBENFACH", "Wirtschaftswissenschaften"], ["ABSCHLUSS", "März 2028 (voraussichtlich)"]] },
@@ -223,7 +223,7 @@ window.SITE = {
       note: "Zeugnisse und Urkunden auf Anfrage."
     },
     experience: {
-      kicker: "03 — Erfahrung",
+      kicker: "Erfahrung",
       roles: [
         { label: "BERUF", years: "2023 – 2024", title: "Dozent für Informatik", org: "Asian University of Bangladesh, Dhaka",
           lines: [["LEHRE", "6 Kurse, u. a. Cyber Security"], ["BETREUUNG", "4 studentische Abschlussprojekte"], ["GREMIEN", "Forschung, Marketing, Aktivitäten"]],
@@ -246,7 +246,7 @@ window.SITE = {
       ]
     },
     research: {
-      kicker: "04 — Forschung",
+      kicker: "Forschung",
       venue: "ACM Distributed Ledger Technologies: Research and Practice · 2026 · Erstautor",
       title: "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
       authors: "<b>N. Sakib</b>, M. Y. Ali, N. M. Momo, M. I. Mumu, M. A. Nahid, F. R. Chowdhury, M. S. Ferdous",
@@ -254,7 +254,7 @@ window.SITE = {
       looking: "Ich suche eine Promotionsstelle im Bereich Sicherheit von LLMs und KI-Agenten."
     },
     projects: {
-      kicker: "05 — Projekte",
+      kicker: "Projekte",
       items: [
         { label: "KI-AGENT", years: "2026", title: "Inbox Triage Agent",
           lines: [["WAS", "Sortiert Support-E-Mails: Kategorie, Dringlichkeit, Antwortentwurf"], ["TECHNIK", "Python · Claude API · strukturiertes JSON"], ["STATUS", "Open Source auf GitHub"]],
@@ -289,7 +289,7 @@ window.SITE = {
       ]
     },
     recommendations: {
-      kicker: "06 — Was andere sagen",
+      kicker: "Was andere sagen",
       title: "",
       // Quotes stay in English on purpose: they are word for word from the signed letters.
       items: [
@@ -301,6 +301,6 @@ window.SITE = {
           name: "Dr. M. Iqbal Hossain", role: "Associate Professor, Informatik · BRAC University", letterFrom: 2 }
       ]
     },
-    contact: { kicker: "07 — Kontakt", title: "Schreiben Sie mir." }
+    contact: { kicker: "", title: "Schreiben Sie mir." }
   }
 };
