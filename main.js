@@ -229,7 +229,7 @@
     } else if (type === "book") {
       cls = L.cal ? "" : "narrow";
       const body = L.cal
-        ? `<iframe class="cal" title="${u.book}" src="https://cal.com/${L.cal}?embed=true&theme=light&layout=month_view&locale=${lang}"></iframe>`
+        ? `<div class="cal" id="cal-inline"></div>`
         : `<div class="ptxt">${u.bookFallback}<div class="row" style="margin-top:22px"><a class="b g" href="mailto:${L.email}?subject=Meeting">${u.email}</a><button class="sm" data-copy="${L.email}">${u.copy}</button></div></div>`;
       h = head("", u.bookTitle, u.bookNote) + `<div class="mb">${body}</div>`;
     } else if (type === "exp") {
@@ -257,7 +257,21 @@
     modal.hidden = false;
     modalState = { type, i };
     $("#fab").classList.add("off");
+    if (type === "book" && L.cal) mountCal();
     const xb = md.querySelector("[data-close]"); if (xb) { xb.onclick = closeModal; xb.focus({ preventScroll: true }); }
+  }
+  /* Cal.com official inline embed (needed so the booking confirmation page shows) */
+  function mountCal() {
+    (function (C, A, Lx) { const p = function (a, ar) { a.q.push(ar); }; const d = C.document;
+      C.Cal = C.Cal || function () { const cal = C.Cal; const ar = arguments;
+        if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; }
+        if (ar[0] === Lx) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || [];
+          if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; }
+        p(cal, ar); };
+    })(window, "https://app.cal.com/embed/embed.js", "init");
+    if (!window.__calInit) { window.Cal("init", "book", { origin: "https://app.cal.com" }); window.__calInit = true; }
+    window.Cal.ns.book("inline", { elementOrSelector: "#cal-inline", calLink: L.cal, config: { layout: "month_view", theme: "light" } });
+    window.Cal.ns.book("ui", { theme: "light", hideEventTypeDetails: false, layout: "month_view" });
   }
   function closeModal() {
     modal.hidden = true; md.innerHTML = ""; modalState = null;
