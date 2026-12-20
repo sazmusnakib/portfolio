@@ -19,7 +19,7 @@ window.SITE = {
     aub: "https://www.aub.ac.bd",
     // Cal.com booking link: your Cal.com username + event, e.g. "nazmus-sakib/30min".
     // Leave empty ("") to show an email button instead of the calendar.
-    cal: "",
+    cal: "nazmus/30min",
     cv: { en: "assets/cv/Nazmus_Sakib_CV.pdf", de: "assets/cv/Nazmus_Sakib_Lebenslauf.pdf" },
     cvPages: { en: ["assets/cv/en-1.jpg", "assets/cv/en-2.jpg"], de: ["assets/cv/de-1.jpg", "assets/cv/de-2.jpg"] },
     report: "assets/report/report.pdf",
