@@ -145,8 +145,8 @@ window.SITE = {
       ]
     },
     recommendations: {
-      kicker: "06 — Recommendations",
-      title: "What others say.",
+      kicker: "06 — What others say",
+      title: "",
       items: [
         { label: "THESIS SUPERVISOR", quote: "He has the academic attitude and the intellectual acumen to be successful in any graduate program.",
           name: "Dr. Md Sadek Ferdous", role: "Associate Professor, CSE · BRAC University",
@@ -289,8 +289,8 @@ window.SITE = {
       ]
     },
     recommendations: {
-      kicker: "06 — Empfehlungen",
-      title: "Was andere sagen.",
+      kicker: "06 — Was andere sagen",
+      title: "",
       // Quotes stay in English on purpose: they are word for word from the signed letters.
       items: [
         { label: "BETREUER DER BACHELORARBEIT", quote: "He has the academic attitude and the intellectual acumen to be successful in any graduate program.",

@@ -70,7 +70,7 @@
       <span class="xa" aria-hidden="true">→</span></div>`).join("")}</div>`);
     // 7 Recommendations
     const c = T.recommendations;
-    slides.push(`<div class="k">${c.kicker}</div><h2>${c.title}</h2><div class="cards3">${c.items.map((it, i) => `
+    slides.push(`<div class="k">${c.kicker}</div>${c.title ? `<h2>${c.title}</h2>` : ""}<div class="cards3">${c.items.map((it, i) => `
       <div class="card rc" role="button" tabindex="0" data-open="letter" data-i="${i}" lang="${lang === "de" ? "de" : "en"}"><div class="gl">${it.label}</div><div class="qm">“</div>
       <p class="qt" lang="en">${it.quote}</p><div class="qn"><b>${it.name}</b><span>${it.role}</span></div><span class="xa" aria-hidden="true">→</span></div>`).join("")}</div>`);
     // 8 Contact
