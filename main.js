@@ -9,7 +9,7 @@
 
   /* ---------- language ---------- */
   function pickLang() {
-    if (location.pathname.startsWith("/de")) return "de";
+    if (/\/de\/?$/.test(location.pathname)) return "de";
     const q = new URLSearchParams(location.search).get("lang");
     if (q === "de" || q === "en") return q;
     let saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
@@ -43,7 +43,7 @@
       <div class="row"><button class="b p" data-open="cv">${u.viewCv}</button><button class="b" data-open="contact">${u.contactMe}</button></div>`);
     // 2 About
     const a = T.about;
-    slides.push(`<div class="about"><img class="photo" src="/assets/photo.jpg" alt="${a.photoAlt}" width="250" height="250"><div><div class="k">${a.kicker}</div><h2>${a.title}</h2><p class="txt">${a.text}</p>${facts(a.facts)}</div></div>`);
+    slides.push(`<div class="about"><img class="photo" src="assets/photo.jpg" alt="${a.photoAlt}" width="250" height="250"><div><div class="k">${a.kicker}</div><h2>${a.title}</h2><p class="txt">${a.text}</p>${facts(a.facts)}</div></div>`);
     // 3 Education
     const e = T.education;
     slides.push(`<div class="k">${e.kicker}</div><div class="edu">${e.degrees.map((d) => `
@@ -119,7 +119,7 @@
     renderMobileMenu();
   }
   function updateUrl() {
-    const base = lang === "de" ? "/de/" : "/";
+    const root = window.SITE_ROOT || "/", base = lang === "de" ? root + "de/" : root;
     const url = base + (idx ? "#" + IDS[idx] : "");
     try { history.replaceState(null, "", url); } catch (e) { location.hash = IDS[idx]; }
   }
@@ -216,7 +216,7 @@
         `<div class="mb pages">${L.cvPages[lang].map((src, k) => `<img src="${src}" alt="CV page ${k + 1}">`).join("")}</div>`;
     } else if (type === "report") {
       cls = "cv";
-      const imgs = Array.from({ length: L.reportPages }, (_, k) => `<img loading="lazy" src="/assets/report/p-${String(k + 1).padStart(2, "0")}.jpg" alt="Report page ${k + 1}">`).join("");
+      const imgs = Array.from({ length: L.reportPages }, (_, k) => `<img loading="lazy" src="assets/report/p-${String(k + 1).padStart(2, "0")}.jpg" alt="Report page ${k + 1}">`).join("");
       h = head("", u.reportTitle, "", `<a class="sm p" href="${L.report}" download>⬇ ${u.download}</a>`) + `<div class="mb pages">${imgs}</div>`;
     } else if (type === "contact") {
       cls = "narrow";
@@ -270,7 +270,7 @@
   go(start, true);
   updateUrl();
 
-  const warm = [L.cv.en, L.cv.de, ...L.cvPages.en, ...L.cvPages.de, "/assets/photo.jpg"];
+  const warm = [L.cv.en, L.cv.de, ...L.cvPages.en, ...L.cvPages.de, "assets/photo.jpg"];
   let loaded = 0;
   const bar = $("#loader .bar i");
   const step = () => { loaded++; bar.style.width = Math.round((loaded / (warm.length + 1)) * 100) + "%"; };

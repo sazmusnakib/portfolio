@@ -18,7 +18,8 @@ My personal website: M.Sc. AI student at FAU Erlangen-Nürnberg, working on the 
 | `styles.css` | Design (colours, fonts, layout, mobile) |
 | `main.js` | Slides, popups, language switch, loading |
 | `assets/` | Photo, fonts, CVs (PDF + page images), ML report |
-| `_redirects`, `netlify.toml` | Netlify settings (the `/de` address and caching) |
+| `de/index.html` | Makes the `/de/` address open the German version |
+| `netlify.toml` | Netlify settings (caching) |
 
 ## How to update
 
@@ -45,4 +46,4 @@ Any static server works, e.g.:
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. (The `/de` address only works on Netlify; locally use `?lang=de`.)
+Then open http://localhost:8000. Works the same on GitHub Pages and Netlify.
